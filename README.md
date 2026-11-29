@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 4 | 0 | 0 | 4 |
+| 5 | 0 | 0 | 5 |
 <!-- stats:end -->
 
 ## Problems
@@ -17,4 +17,5 @@ My solutions to LeetCode problems.
 | 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | String | [Python3](Easy/0058-length-of-last-word/solution.py) |
 | 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math | [Python3](Easy/0066-plus-one/solution.py) |
 | 0067 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | Math, String, Bit Manipulation, Simulation | [Python3](Easy/0067-add-binary/solution.py) |
+| 0069 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Math, Binary Search, Newton's Method | [Python3](Easy/0069-sqrtx/solution.py) |
 <!-- problems:end -->
