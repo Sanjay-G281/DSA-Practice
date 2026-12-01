@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 6 | 0 | 0 | 6 |
+| 7 | 0 | 0 | 7 |
 <!-- stats:end -->
 
 ## Problems
@@ -19,4 +19,5 @@ My solutions to LeetCode problems.
 | 0067 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | Math, String, Bit Manipulation, Simulation | [Python3](Easy/0067-add-binary/solution.py) |
 | 0069 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Math, Binary Search, Newton's Method | [Python3](Easy/0069-sqrtx/solution.py) |
 | 0070 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Math, Dynamic Programming, Memoization | [Python3](Easy/0070-climbing-stairs/solution.py) |
+| 0083 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | Linked List | [Python3](Easy/0083-remove-duplicates-from-sorted-list/solution.py) |
 <!-- problems:end -->
