@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 8 | 0 | 0 | 8 |
+| 9 | 0 | 0 | 9 |
 <!-- stats:end -->
 
 ## Problems
@@ -21,4 +21,5 @@ My solutions to LeetCode problems.
 | 0070 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Math, Dynamic Programming, Memoization | [Python3](Easy/0070-climbing-stairs/solution.py) |
 | 0083 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | Linked List | [Python3](Easy/0083-remove-duplicates-from-sorted-list/solution.py) |
 | 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Two Pointers, Sorting | [Python3](Easy/0088-merge-sorted-array/solution.py) |
+| 0094 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | [Python3](Easy/0094-binary-tree-inorder-traversal/solution.py) |
 <!-- problems:end -->
