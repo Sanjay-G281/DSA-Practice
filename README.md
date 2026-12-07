@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 10 | 0 | 0 | 10 |
+| 11 | 0 | 0 | 11 |
 <!-- stats:end -->
 
 ## Problems
@@ -23,4 +23,5 @@ My solutions to LeetCode problems.
 | 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Two Pointers, Sorting | [Python3](Easy/0088-merge-sorted-array/solution.py) |
 | 0094 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | [Python3](Easy/0094-binary-tree-inorder-traversal/solution.py) |
 | 0100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | [Python3](Easy/0100-same-tree/solution.py) |
+| 0101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | [Python3](Easy/0101-symmetric-tree/solution.py) |
 <!-- problems:end -->
